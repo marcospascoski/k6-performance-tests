@@ -1,0 +1,23 @@
+{
+  "name": "k6",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test:smoke": "dotenv -e .env -- k6 run tests/k6/smoke.test.js",
+    "test:load": "dotenv -e .env -- k6 run tests/k6/load.test.js",
+    "test:stress": "dotenv -e .env -- k6 run tests/k6/stress.test.js",
+    "test:spike": "dotenv -e .env -- k6 run tests/k6/spike.test.js",
+    "test:soak": "dotenv -e .env -- k6 run tests/k6/soak.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "dotenv-cli": "^11.0.0"
+  }
+}
